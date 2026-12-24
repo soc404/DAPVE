@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "image_head": {
+    "hidden": 128,
+    "dropout": 0.2,
+    "epochs": 24,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01
+  },
+  "model": {
+    "hidden": 32,
+    "disc_radius": 0.5,
+    "outer_radius": 1.5,
+    "neighborhood": 0.5
+  },
+  "training": {
+    "epochs": 16,
+    "batch_size": 32,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "residual_penalty": 0.01,
+    "consistency_weight": 0.1
+  },
+  "evaluation": {
+    "source_specificity": 0.95,
+    "bootstrap_repetitions": 2000
+  }
+}
